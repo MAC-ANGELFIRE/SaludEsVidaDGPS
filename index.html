@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="es-PY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#061529">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="PROMOCIÓN TEAM: ¡Sé parte del equipo de ganadores! Juego oficial de promoción de la salud para stands de exhibición. Ministerio de Salud Pública y Bienestar Social - Dirección General de Promoción de la Salud.">
+<title>Promoción Team · ¡Sé parte del equipo de ganadores!</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="bg" aria-hidden="true">
+  <div class="bg-pitch"></div>
+  <div class="bg-glow bg-glow-a"></div>
+  <div class="bg-glow bg-glow-b"></div>
+</div>
+
+<div class="app">
+
+  <header class="topbar">
+    <div class="org">
+      <svg class="seal" viewBox="0 0 48 48" aria-hidden="true">
+        <defs>
+          <linearGradient id="sealGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#26d18c"></stop>
+            <stop offset="1" stop-color="#0b7a55"></stop>
+          </linearGradient>
+        </defs>
+        <path d="M24 2.8 41 9v13c0 11.1-7.4 19.7-17 23.2C14.4 41.7 7 33.1 7 22V9l17-6.2Z"
+              fill="url(#sealGrad)" stroke="rgba(255,255,255,.55)" stroke-width="1.4"></path>
+        <path d="M21.9 13.5h4.2v7.2h7.2v4.2h-7.2v7.2h-4.2v-7.2h-7.2v-4.2h7.2z" fill="#ffffff"></path>
+      </svg>
+      <div class="org-txt">
+        <span class="org-country">República del Paraguay</span>
+        <span class="org-ministry">Ministerio de Salud Pública y Bienestar Social</span>
+        <span class="org-dir">Dirección General de Promoción de la Salud</span>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="btn-sound" aria-label="Activar o silenciar sonido" title="Sonido">🔊</button>
+      <button class="icon-btn" id="btn-full" aria-label="Pantalla completa" title="Pantalla completa">⛶</button>
+    </div>
+  </header>
+
+  <main class="screens">
+
+    <!-- ================= PANTALLA DE ATRACCIÓN ================= -->
+    <section class="screen screen-attract is-active" id="screen-attract">
+      <div class="attract-grid">
+        <div class="attract-hero">
+          
+          <!-- Personaje con chaleco verde y escudo de promoción de salud -->
+          <div class="hero-character-badge" aria-hidden="true">
+            <svg viewBox="0 0 160 140" class="hero-char-svg">
+              <defs>
+                <linearGradient id="vestGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#1ee28a"></stop>
+                  <stop offset="100%" stop-color="#0b9756"></stop>
+                </linearGradient>
+                <linearGradient id="shieldGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#22d18b"></stop>
+                  <stop offset="100%" stop-color="#0a6f4d"></stop>
+                </linearGradient>
+              </defs>
+              <!-- Escudo de fondo -->
+              <path d="M80 8 L124 24 v36 c0 30 -20 54 -44 64 C56 122 36 98 36 68 V24 Z"
+                    fill="url(#shieldGrad)" opacity="0.32" stroke="rgba(34,209,139,.4)" stroke-width="2"></path>
+              
+              <!-- Personaje Promotor de Salud -->
+              <g transform="translate(80, 72)">
+                <!-- Piernas y shorts -->
+                <rect x="-14" y="24" width="28" height="18" rx="4" fill="#0f263e"></rect>
+                <rect x="-12" y="42" width="9" height="18" rx="3" fill="#12283d"></rect>
+                <rect x="3" y="42" width="9" height="18" rx="3" fill="#12283d"></rect>
+                <!-- Zapatillas deportivas -->
+                <rect x="-15" y="56" width="13" height="7" rx="3" fill="#ffffff"></rect>
+                <rect x="2" y="56" width="13" height="7" rx="3" fill="#ffffff"></rect>
+                
+                <!-- Remera blanca interior -->
+                <rect x="-17" y="-12" width="34" height="38" rx="8" fill="#ffffff"></rect>
+                
+                <!-- CHALECO SOLO VERDE (sin blanco) DE PROMOCIÓN DE LA SALUD -->
+                <rect x="-18" y="-14" width="36" height="38" rx="7" fill="url(#vestGrad)"></rect>
+                <!-- Detalle sutil de costura en verde puro -->
+                <path d="M-18,6 L18,6" stroke="#065f38" stroke-width="1.5" stroke-dasharray="3 2"></path>
+                <!-- Cuello V del chaleco verde -->
+                <polygon points="-7,-14 0,-4 7,-14" fill="#0b9756"></polygon>
+                <!-- Cruz de la Salud sobre el chaleco verde -->
+                <circle cx="-8" cy="-5" r="4" fill="#065f38"></circle>
+                <rect x="-10" y="-6" width="4" height="2" fill="#34d399"></rect>
+                <rect x="-9" y="-7" width="2" height="4" fill="#34d399"></rect>
+                
+                <!-- Cabeza y rostro -->
+                <circle cx="0" cy="-28" r="14" fill="#f3c9a3"></circle>
+                <!-- Gorra VERDE institucional -->
+                <path d="M-14,-28 a14,14 0 0,1 28,0 Z" fill="#0b9756"></path>
+                <rect x="-2" y="-30" width="20" height="5" rx="2" fill="#0b9756"></rect>
+                <!-- Ojos sonrientes y sonrisa -->
+                <circle cx="4" cy="-28" r="2" fill="#102030"></circle>
+                <path d="M2,-23 Q6,-20 9,-23" stroke="#102030" stroke-width="2" fill="none" stroke-linecap="round"></path>
+                
+                <!-- Brazos: pulgar arriba y pelota de fútbol -->
+                <!-- Brazo izquierdo saludando con pulgar arriba -->
+                <path d="M-17,-8 L-30,-18" stroke="#f3c9a3" stroke-width="7" stroke-linecap="round"></path>
+                <circle cx="-32" cy="-20" r="5" fill="#f3c9a3"></circle>
+                <!-- Brazo derecho sosteniendo la pelota de fútbol -->
+                <path d="M17,-8 L28,8" stroke="#f3c9a3" stroke-width="7" stroke-linecap="round"></path>
+                <circle cx="34" cy="14" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"></circle>
+                <circle cx="34" cy="14" r="4" fill="#0f172a"></circle>
+              </g>
+            </svg>
+            <span class="hero-char-caption">Promotor Oficial · Chaleco Verde</span>
+          </div>
+
+          <p class="kicker">Juego oficial del stand de salud</p>
+          <h1 class="logo">PROMOCIÓN <span>TEAM</span></h1>
+          <p class="tagline">¡Sé parte del equipo de ganadores!<br><b>El deporte se juega en la cancha. La salud, todos los días.</b></p>
+
+          <button class="btn btn-primary btn-xl pulse" id="btn-play">TOCÁ PARA JUGAR</button>
+          <p class="hint-small">3 tiempos · 2 minutos base (¡sin parar si no perdés!) · sin registro</p>
+
+          <ul class="round-chips">
+            <li><span>🥗</span> Canasta saludable (Más frutas y verduras)</li>
+            <li><span>⚽</span> 5 Penales realistas al ángulo</li>
+            <li><span>🏃</span> Carrera final (¡1 sola vida · Verduras invisibles!)</li>
+          </ul>
+        </div>
+
+        <div class="attract-side">
+          <div class="card toplist-card">
+            <div class="card-head">
+              <h2>Ranking de la jornada</h2>
+              <span class="dot-live">EN VIVO</span>
+            </div>
+            <div id="attract-top" class="toplist"></div>
+          </div>
+          <p class="side-note">Presioná <b>F</b> para pantalla completa · <b>Esc</b> para volver al inicio</p>
+        </div>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track" id="ticker"></div>
+      </div>
+    </section>
+
+    <!-- ================= FICHA DEL JUGADOR ================= -->
+    <section class="screen screen-setup" id="screen-setup">
+      <div class="card setup-card">
+        <p class="kicker">Antes de entrar a la cancha</p>
+        <h2>Fichá tu jugador</h2>
+        <p class="muted">Elegí tu nombre y la camiseta para integrar el <b>Promoción Team</b>.</p>
+
+        <label class="field" for="input-name">
+          <span>Nombre o apodo</span>
+          <div class="input-row">
+            <input id="input-name" type="text" maxlength="12" autocomplete="off" spellcheck="false"
+                   placeholder="Ej.: Pynandi" inputmode="text">
+            <button class="icon-btn dice" id="btn-dice" aria-label="Nombre al azar" title="Nombre al azar">🎲</button>
+          </div>
+        </label>
+
+        <div class="field">
+          <span>Camiseta de juego</span>
+          <div class="kits" id="kits"></div>
+        </div>
+
+        <button class="btn btn-primary btn-lg" id="btn-kickoff">ENTRAR A LA CANCHA</button>
+        <button class="btn btn-ghost" id="btn-back-attract">Volver al inicio</button>
+      </div>
+    </section>
+
+    <!-- ================= JUEGO ================= -->
+    <section class="screen screen-play" id="screen-play">
+      <div class="hud">
+        <div class="hud-block">
+          <span class="round-tag" id="hud-round">1er tiempo</span>
+          <span class="hud-title" id="hud-title">Canasta saludable</span>
+        </div>
+        <div class="hud-timer">
+          <div class="timer-bar"><div class="timer-fill" id="hud-timer"></div></div>
+        </div>
+        <div class="hud-block hud-right">
+          <span class="hud-score" id="hud-score">0</span>
+          <span class="hud-lives" id="hud-lives"></span>
+        </div>
+      </div>
+
+      <div class="stage">
+        <canvas id="canvas"></canvas>
+        <div class="overlay is-hidden" id="overlay">
+          <div class="overlay-card">
+            <p class="overlay-kicker" id="ov-kicker">1er tiempo</p>
+            <h2 id="ov-title">Canasta saludable</h2>
+            <p id="ov-desc">Mové la canasta y atrapá agua, frutas y verduras.</p>
+            <p class="overlay-tip" id="ov-tip"></p>
+            <div class="countdown" id="ov-count"></div>
+            <button class="btn btn-primary" id="ov-btn">TOCÁ PARA EMPEZAR</button>
+            <div class="ov-copyright">::: TODOS LOS DERECHOS RESERVADOS, POWERED BY ANGELFIRE &gt;Angel D. Benitez P, :::</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESULTADO ================= -->
+    <section class="screen screen-result" id="screen-result">
+      <div class="result-wrap">
+        <p class="kicker">Final del partido · Promoción Team</p>
+        <div class="rank-badge" id="res-emoji">🏆</div>
+        <h2 class="rank-name" id="res-rank">Capitán Saludable</h2>
+        <div class="score-big"><span id="res-score">0</span><small>pts</small></div>
+        <p class="res-player" id="res-player"></p>
+
+        <div class="breakdown" id="res-breakdown"></div>
+
+        <div class="card tip-card">
+          <span class="tip-ico">💡</span>
+          <p id="res-tip"></p>
+        </div>
+
+        <div class="card toplist-card compact">
+          <div class="card-head"><h2>Ranking de la jornada</h2></div>
+          <div class="toplist" id="res-top"></div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn btn-primary" id="btn-again">JUGAR OTRA VEZ</button>
+          <button class="btn btn-ghost" id="btn-ranking">VER RANKING</button>
+        </div>
+        <p class="auto-note" id="auto-note"></p>
+
+        <!-- Copyright obligatorio al final del juego -->
+        <div class="res-copyright">::: TODOS LOS DERECHOS RESERVADOS, POWERED BY ANGELFIRE &gt;Angel D. Benitez P, :::</div>
+      </div>
+    </section>
+
+    <!-- ================= RANKING ================= -->
+    <section class="screen screen-ranking" id="screen-ranking">
+      <div class="card ranking-card">
+        <p class="kicker">Stand de promoción de la salud</p>
+        <h2>Ranking de la jornada</h2>
+        <div class="ranking-list" id="ranking-list"></div>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="btn-close-ranking">VOLVER</button>
+          <button class="btn btn-ghost btn-tiny" id="btn-clear-ranking">Borrar ranking</button>
+        </div>
+        <div class="res-copyright">::: TODOS LOS DERECHOS RESERVADOS, POWERED BY ANGELFIRE &gt;Angel D. Benitez P, :::</div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span class="footer-note">Promoción Team · ¡Sé parte del equipo de ganadores!</span>
+    <span class="credit">::: TODOS LOS DERECHOS RESERVADOS, POWERED BY <b>ANGELFIRE</b> &gt;Angel D. Benitez P, :::</span>
+  </footer>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/util.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/store.js"></script>
+<script src="js/games/catch.js"></script>
+<script src="js/games/penalty.js"></script>
+<script src="js/games/runner.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
